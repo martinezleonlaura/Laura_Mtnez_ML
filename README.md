@@ -1,4 +1,4 @@
-# Optimización del Control de Calidad en Siderurgia mediante Machine Learning
+# Clasificación Predictiva de Defectos en Placas de Acero mediante Machine Learning
 
 **Proyecto de Machine Learning realizado durante el Bootcamp de Data Science & IA (The Bridge, Bilbao 2026)**
 **Autora:** Laura Martínez León
